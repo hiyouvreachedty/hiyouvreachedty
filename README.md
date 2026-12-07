@@ -78,8 +78,8 @@ I’m a designer-first developer with a strong eye for branding, layout, and dig
 - **Punktured Art** — branding-aware website work for a tattoo studio
 - **New Tierra Immigration** — web design and branding work for immigration consultancy
 - **Canadian International Student Magazine** — Web development and blog updates
-- **Tresor Design** — personal creative studio direction and digital identity
-- **Squabble Up** — concept/product work around business discovery and lead generation
+- **TRẼZOR Design** — personal creative studio direction and digital identity
+- **Kale Blakely Realestate** — concept/product work around business discovery and lead generation
 - **Anderson Plumbing** — practical business-focused website execution
 - **Inkflow** — tattoo workflow and presentation concept
 - **Client Mastery Suite** — system-focused client management concept
